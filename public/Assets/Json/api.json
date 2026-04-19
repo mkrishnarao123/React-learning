@@ -412,19 +412,9 @@
             ],
             "users": [
                 {
-                    "email": "sreedhar@detecttechnologies.com",
+                    "email": "krishnarao@detecttechnologies.com",
                     "id": 1,
                     "isActive": true
-                },
-                {
-                    "email": "penchal@detecttechnologies.com",
-                    "id": 2,
-                    "isActive": true
-                },
-                {
-                    "email": "sai@detecttechnologies.com",
-                    "id": 3,
-                    "isActive": false
                 }
             ]
         },
@@ -1279,18 +1269,8 @@
             ],
             "users": [
                 {
-                    "email": "sreedhar@detecttechnologies.com",
+                    "email": "krishnarao@detecttechnologies.com",
                     "id": 1,
-                    "isActive": false
-                },
-                {
-                    "email": "penchal@detecttechnologies.com",
-                    "id": 2,
-                    "isActive": true
-                },
-                {
-                    "email": "sai@detecttechnologies.com",
-                    "id": 3,
                     "isActive": false
                 }
             ]
@@ -2146,19 +2126,9 @@
             ],
             "users": [
                 {
-                    "email": "sreedhar@detecttechnologies.com",
+                    "email": "krishnarao@detecttechnologies.com",
                     "id": 1,
                     "isActive": true
-                },
-                {
-                    "email": "penchal@detecttechnologies.com",
-                    "id": 2,
-                    "isActive": false
-                },
-                {
-                    "email": "sai@detecttechnologies.com",
-                    "id": 3,
-                    "isActive": false
                 }
             ]
         }
